@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block title %}{{ _('Map') }} - 通報アプリ{% endblock %}
+{% block content %}
+  <h1>🗺️ {{ _('Map') }}</h1>
+  <div id="map"></div>
+
+  <div id="controls">
+    <input id="q" placeholder="🔍 {{ _('Search...') }}" type="text">
+    <select id="category">
+      <option value="">{{ _('All categories') }}</option>
+      <option value="safety">✅ {{ _('Safety') }}</option>
+      <option value="hazard">⚠️ {{ _('Hazard') }}</option>
+    </select>
+    <button id="search">{{ _('Search') }}</button>
+  </div>
+
+  <section id="notifications">
+    <h2>🔔 {{ _('Notifications') }}</h2>
+    <ul id="notifications-list"></ul>
+  </section>
+
+{% endblock %}

@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+{% block title %}{{ _('Report') }} - 通報アプリ{% endblock %}
+{% block content %}
+  <h1>📝 {{ _('Submit Report') }}</h1>
+  <form method="post" action="/report">
+    <label>
+      {{ _('Title') }}
+      <input name="title" required placeholder="{{ _('Title') }}">
+    </label>
+    
+    <label>
+      {{ _('Description') }}
+      <textarea name="description" rows="5" required placeholder="{{ _('Description') }}"></textarea>
+    </label>
+    
+    <label>
+      {{ _('Category') }}
+      <select name="category" required>
+        <option value="safety">✅ {{ _('Safety') }}</option>
+        <option value="hazard">⚠️ {{ _('Hazard') }}</option>
+      </select>
+    </label>
+    
+    <div style="display: flex; gap: 12px;">
+      <label style="flex: 1;">
+        {{ _('Latitude') }}
+        <input name="lat" value="35.6895" type="number" step="any" required>
+      </label>
+      <label style="flex: 1;">
+        {{ _('Longitude') }}
+        <input name="lng" value="139.6917" type="number" step="any" required>
+      </label>
+    </div>
+    
+    <button type="submit">{{ _('Send') }}</button>
+  </form>
+{% endblock %}

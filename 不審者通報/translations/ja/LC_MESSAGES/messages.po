@@ -1,0 +1,58 @@
+# Japanese translations
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Map"
+msgstr "マップ"
+
+msgid "Report"
+msgstr "通報"
+
+msgid "History"
+msgstr "履歴"
+
+msgid "Search..."
+msgstr "検索..."
+
+msgid "All categories"
+msgstr "全カテゴリ"
+
+msgid "Safety"
+msgstr "安全"
+
+msgid "Hazard"
+msgstr "危険"
+
+msgid "Search"
+msgstr "検索"
+
+msgid "Notifications"
+msgstr "通知"
+
+msgid "Submit Report"
+msgstr "通報を送信"
+
+msgid "Title"
+msgstr "タイトル"
+
+msgid "Description"
+msgstr "説明"
+
+msgid "Category"
+msgstr "カテゴリ"
+
+msgid "Latitude"
+msgstr "緯度"
+
+msgid "Longitude"
+msgstr "経度"
+
+msgid "Send"
+msgstr "送信"
+
+msgid "Report History"
+msgstr "通報履歴"
+
+msgid "No reports yet"
+msgstr "まだ通報はありません"

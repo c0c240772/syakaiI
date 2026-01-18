@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% block title %}{{ _('History') }} - 通報アプリ{% endblock %}
+{% block content %}
+  <h1>📋 {{ _('Report History') }}</h1>
+  <ul>
+  {% for r in reports %}
+    <li>
+      <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 8px;">
+        <strong>{{ r.title }}</strong>
+        <span style="font-size: 0.85em; color: #718096;">{{ r.created_at.strftime('%Y-%m-%d %H:%M') }}</span>
+      </div>
+      <div style="color: #718096; font-size: 0.9em; margin-bottom: 8px;">
+        {% if r.category == 'safety' %}✅{% else %}⚠️{% endif %} {{ r.category }}
+      </div>
+      <div style="color: #4a5568;">{{ r.description }}</div>
+      <div style="color: #a0aec0; font-size: 0.85em; margin-top: 8px;">
+        📍 {{ r.lat }}, {{ r.lng }}
+      </div>
+    </li>
+  {% else %}
+    <li style="text-align: center; color: #a0aec0;">{{ _('No reports yet') }}</li>
+  {% endfor %}
+  </ul>
+{% endblock %}

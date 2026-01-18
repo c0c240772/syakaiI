@@ -1,0 +1,58 @@
+# English translations
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Map"
+msgstr "Map"
+
+msgid "Report"
+msgstr "Report"
+
+msgid "History"
+msgstr "History"
+
+msgid "Search..."
+msgstr "Search..."
+
+msgid "All categories"
+msgstr "All categories"
+
+msgid "Safety"
+msgstr "Safety"
+
+msgid "Hazard"
+msgstr "Hazard"
+
+msgid "Search"
+msgstr "Search"
+
+msgid "Notifications"
+msgstr "Notifications"
+
+msgid "Submit Report"
+msgstr "Submit Report"
+
+msgid "Title"
+msgstr "Title"
+
+msgid "Description"
+msgstr "Description"
+
+msgid "Category"
+msgstr "Category"
+
+msgid "Latitude"
+msgstr "Latitude"
+
+msgid "Longitude"
+msgstr "Longitude"
+
+msgid "Send"
+msgstr "Send"
+
+msgid "Report History"
+msgstr "Report History"
+
+msgid "No reports yet"
+msgstr "No reports yet"
